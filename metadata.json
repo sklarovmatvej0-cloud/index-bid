@@ -1,0 +1,6 @@
+{
+  "name": "Инфополис БИД - БГИИК",
+  "description": "Интерактивная профориентационная игра кафедры библиотечно-информационной деятельности БГИИК: три проф-трека, 12 заданий и призы за библики.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
